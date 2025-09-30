@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'modul6/modul6.dart';
 import 'modul7/modul7.dart';
+import 'modul8/modul8.dart';
 
 void main() {
   runApp(const MyApp());
@@ -42,6 +43,16 @@ class HomePage extends StatelessWidget {
               );
             },
             child: const Text('Modul 7'),
+          ),
+          SizedBox(height: 16),
+          ElevatedButton(
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => Modul8()),
+              );
+            },
+            child: const Text('Modul 8'),
           ),
         ],
       ),

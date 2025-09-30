@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../main.dart';
 import 'home.dart';
 import 'named_entry.dart';
 import 'tugas_entry.dart';
@@ -12,6 +13,15 @@ class Modul7 extends StatelessWidget {
         title: const Text(
           "Praktikum Mobile - Modul 7",
           style: TextStyle(color: Colors.black),
+        ),
+        leading: IconButton(
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => MyApp()),
+            );
+          },
+          icon: const Icon(Icons.arrow_back),
         ),
         backgroundColor: Colors.cyanAccent,
       ),

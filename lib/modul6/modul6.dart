@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:mobile_practicum/modul6/list.dart';
-import 'package:mobile_practicum/modul6/grid.dart';
-import 'package:mobile_practicum/modul6/gridview_builder.dart';
-import 'package:mobile_practicum/modul6/listview_builder.dart';
-import 'package:mobile_practicum/modul6/tugas.dart';
+import 'list.dart';
+import 'grid.dart';
+import 'gridview_builder.dart';
+import 'listview_builder.dart';
+import 'tugas.dart';
 
 class Modul6 extends StatelessWidget {
   const Modul6({super.key});

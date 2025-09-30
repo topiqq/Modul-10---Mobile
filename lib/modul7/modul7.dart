@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:mobile_practicum/modul7/home.dart';
-import 'package:mobile_practicum/modul7/home1.dart';
-import 'package:mobile_practicum/modul7/named_entry.dart';
-
+import 'home.dart';
+import 'named_entry.dart';
+import 'tugas_entry.dart';
 
 class Modul7 extends StatelessWidget {
   const Modul7({super.key});
@@ -38,6 +37,16 @@ class Modul7 extends StatelessWidget {
                 );
               },
               child: const Text('Navigasi NamedRoute'),
+            ),
+            SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => TugasEntry()),
+                );
+              },
+              child: const Text('Tugas'),
             ),
           ],
         ),

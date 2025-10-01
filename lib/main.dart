@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'modul9/modul9.dart';
 import 'modul6/modul6.dart';
 import 'modul7/modul7.dart';
 import 'modul8/modul8.dart';
@@ -23,38 +24,52 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Mobile Practicum')),
-      body: Column(
-        children: [
-          ElevatedButton(
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => Modul6()),
-              );
-            },
-            child: const Text('Modul 6'),
-          ),
-          SizedBox(height: 16),
-          ElevatedButton(
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => Modul7()),
-              );
-            },
-            child: const Text('Modul 7'),
-          ),
-          SizedBox(height: 16),
-          ElevatedButton(
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => Modul8()),
-              );
-            },
-            child: const Text('Modul 8'),
-          ),
-        ],
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => Modul6()),
+                );
+              },
+              child: const Text('Modul 6 - Mobile Practicum'),
+            ),
+            SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => Modul7()),
+                );
+              },
+              child: const Text('Modul 7 - Mobile Practicum'),
+            ),
+            SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => Modul8()),
+                );
+              },
+              child: const Text('Modul 8 - Mobile Practicum'),
+            ),
+            SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => Modul9()),
+                );
+              },
+              child: const Text('Modul 9 - Mobile Practicum'),
+            ),
+          ],
+        ),
       ),
     );
   }
